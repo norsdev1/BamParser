@@ -1,8 +1,8 @@
 # BamParser
 
-Manuel SS (screenshare / PC check) için **BAM (Background Activity Moderator)** okuyucu.
-FiveM'de elle baktığın kişilere indirtip çalıştırırsın; Windows'un `bam` kaydından son çalışan
-programları okur, imzasını kontrol eder ve şüpheli olanları işaretler.
+Manuel SS (screenshare) ve Windows adli bilişimi için **BAM (Background Activity Moderator)** okuyucu.
+FiveM dahil her oyunun SS kontrolünde ya da bir PC'de son çalışan programları incelemek için kullanılır.
+Windows'un `bam` kaydından son çalışan programları okur, imzasını kontrol eder ve şüpheli olanları işaretler.
 
 Tek `.exe`, yönetici olarak açılır, arayüz İngilizce. **Dış kütüphane / başkasının lisansı yok:**
 arayüz, yazı ve simgeler Windows'un kendi parçalarıyla (Direct2D, DirectWrite, WIC) çizilir,
