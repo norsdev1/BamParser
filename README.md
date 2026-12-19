@@ -121,4 +121,4 @@ motoru bellek hatası (ASan/UBSan) yakalayıcısıyla çalıştırır. `YARA` ve
 made by **Nors** — <https://github.com/norsdev1>
 
 Projede başka bir kişinin ya da programın ismi/lisansı kullanılmaz; eski cheat tespit adları
-(AutoHotkey, KeyAuth, Discord webhook vb.) sadece *tespit edilen şeyin* adıdır, bağımlılık değildir.
+(AutoHotkey, KeyAuth, Discord webhook vb.) sadece *tespit edilen şeyin* adıdır.
