@@ -4,6 +4,8 @@
 [![Platform](https://img.shields.io/badge/platform-Windows-0078D6?logo=windows&logoColor=white)](#)
 [![Language](https://img.shields.io/badge/C%2B%2B-17-00599C?logo=cplusplus&logoColor=white)](#)
 
+🇬🇧 English · 🇹🇷 [Türkçe](README.tr.md)
+
 A **BAM (Background Activity Moderator)** reader for manual screenshare (SS) checks and Windows forensics.
 Use it for screenshare checks in any game (FiveM included) or to review what recently ran on a PC.
 It reads the last-run programs from the Windows `bam` registry, verifies their signatures, and flags the suspicious ones.
